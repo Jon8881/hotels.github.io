@@ -1,0 +1,1852 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выбор премиум-отелей Москвы для деловых поездок</title>
+    <style>
+:root {
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background: var(--color-background);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+}
+
+.slide {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease-standard);
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.slide.active {
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Title Slide */
+#title-slide {
+  background: linear-gradient(135deg, #0a192f 0%, #1a365d 50%, #2c5282 100%);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-32);
+}
+
+.title-content {
+  max-width: 800px;
+}
+
+.title-content h1 {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+  margin-bottom: var(--space-24);
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.title-content.animate h1 {
+  animation: fadeInUp 0.8s var(--ease-standard) forwards;
+}
+
+.title-content p {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.title-content.animate p {
+  animation: fadeInUp 0.8s var(--ease-standard) 0.2s forwards;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border: none;
+  padding: 16px 40px;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-standard);
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.title-content.animate .btn-primary {
+  animation: fadeInUp 0.8s var(--ease-standard) 0.4s forwards;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+  transform: scale(1.05);
+}
+
+/* Dashboard Slide */
+#dashboard-slide {
+  background: var(--color-background);
+  padding: 20px;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h2 {
+  font-size: 36px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-16);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  text-align: center;
+}
+
+.stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--space-8);
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chart-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.chart-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+
+.chart-container {
+  height: 300px;
+  position: relative;
+}
+
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: 12px 32px;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-standard);
+  margin: 0 auto;
+  display: block;
+}
+
+.btn-secondary:hover {
+  background: var(--color-secondary-hover);
+  transform: scale(1.05);
+}
+
+/* Hotel Slides */
+.hotel-slide {
+  background: var(--color-background);
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.hotel-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-card-border);
+  padding: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.hotel-image {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.hotel-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.room-card {
+  background: var(--color-background);
+  border: 2px solid var(--color-card-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  position: relative;
+  transition: all var(--duration-normal) var(--ease-standard);
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.room-standard {
+  border-color: rgba(var(--color-slate-500-rgb), 0.3);
+}
+
+.room-business {
+  border-color: #D4AF37;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, var(--color-background) 100%);
+}
+
+.room-presidential {
+  border: 3px solid;
+  border-image: linear-gradient(135deg, #FFD700, #FFA500, #FFD700) 1;
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.08) 0%, rgba(255, 165, 0, 0.05) 100%);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+.business-badge {
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  background: linear-gradient(135deg, #D4AF37, #F4D03F);
+  color: #000;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.5px;
+}
+
+.presidential-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: #000;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.4);
+}
+
+.room-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  margin-top: 8px;
+}
+
+.room-icon {
+  font-size: 28px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-secondary);
+  border-radius: 50%;
+}
+
+.presidential-icon {
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  font-size: 24px;
+}
+
+.room-name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.room-size {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.room-price {
+  font-size: 22px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin: 12px 0;
+}
+
+.presidential-price {
+  font-size: 26px;
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.room-features {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  line-height: 1.5;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.parking-info,
+.restaurant-info {
+  color: var(--color-text);
+  line-height: 1.6;
+  background: var(--color-secondary);
+  padding: 12px 16px;
+  border-radius: var(--radius-base);
+  border-left: 3px solid var(--color-primary);
+}
+
+.hotel-header {
+  margin-bottom: 32px;
+}
+
+.hotel-name {
+  font-size: 36px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-16);
+}
+
+.hotel-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.meta-value {
+  font-size: 24px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.rating-stars {
+  display: flex;
+  gap: 4px;
+  font-size: 20px;
+}
+
+.hotel-section {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+  margin-bottom: var(--space-12);
+}
+
+.pros-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pros-list li {
+  padding: 8px 0;
+  padding-left: 28px;
+  position: relative;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.pros-list li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+  font-size: 18px;
+}
+
+.recommended-badge {
+  display: inline-block;
+  background: var(--color-secondary);
+  color: var(--color-text);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.review-quote {
+  background: var(--color-secondary);
+  padding: 16px 20px;
+  border-left: 4px solid var(--color-primary);
+  border-radius: var(--radius-base);
+  font-style: italic;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.cons-text {
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Top Navigation */
+.top-navigation {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--color-surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px 0;
+  border-bottom: 2px solid var(--color-border);
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Bottom Navigation */
+.bottom-navigation {
+  position: sticky;
+  bottom: 0;
+  z-index: 1000;
+  background: var(--color-surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  gap: 12px;
+  padding: 16px 0;
+  border-top: 2px solid var(--color-border);
+  flex-wrap: wrap;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.slide-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.current-hotel-name {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  text-align: center;
+}
+
+.btn-website {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
+  color: var(--color-btn-primary-text);
+  border: none;
+  padding: 16px 32px;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-standard);
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(33, 128, 141, 0.3);
+}
+
+.btn-website:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(33, 128, 141, 0.4);
+}
+
+.hotel-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.hotel-table thead {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+}
+
+.hotel-table th,
+.hotel-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hotel-table th {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hotel-table tbody tr:hover {
+  background: var(--color-secondary);
+}
+
+.hotel-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.btn-table {
+  background: var(--color-secondary);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: 8px 16px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.btn-table:hover {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  transform: scale(1.05);
+}
+
+.hotel-table-section {
+  margin-bottom: 40px;
+}
+
+
+
+.nav-btn {
+  background: var(--color-secondary);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: 10px 20px;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-standard);
+  white-space: nowrap;
+}
+
+.nav-btn-top,
+.nav-btn-bottom {
+  flex: 1;
+  min-width: 120px;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: var(--color-secondary-hover);
+  transform: scale(1.05);
+}
+
+.nav-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.slide-counter {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.slide-counter-top {
+  font-size: var(--font-size-xl);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-bold);
+  background: var(--color-secondary);
+  padding: 8px 16px;
+  border-radius: var(--radius-base);
+}
+
+/* Cuisine and Contacts Section */
+.cuisine-contacts-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  background: var(--color-background);
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-primary);
+}
+
+.cuisine-block,
+.contacts-block {
+  background: var(--color-surface);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-card-border);
+}
+
+.cuisine-text {
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-weight: var(--font-weight-medium);
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.contact-value {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.contact-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.contact-link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-contact {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px 20px;
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-standard);
+}
+
+.btn-call {
+  background: var(--color-success);
+  color: var(--color-btn-primary-text);
+  border: none;
+}
+
+.btn-call:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-2px);
+}
+
+.btn-book {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
+  color: var(--color-btn-primary-text);
+  border: none;
+  box-shadow: 0 4px 12px rgba(33, 128, 141, 0.3);
+}
+
+.btn-book:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(33, 128, 141, 0.4);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+  
+  .slide {
+    padding: 0;
+  }
+  
+  .hotel-slide {
+    padding: 12px;
+  }
+  
+  .title-content h1 {
+    font-size: 28px;
+  }
+  
+  .title-content p {
+    font-size: 16px;
+  }
+  
+  .hotel-name {
+    font-size: 22px;
+  }
+  
+  .hotel-container {
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .hotel-meta {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .top-navigation {
+    position: sticky;
+    top: 0;
+    padding: 12px;
+    border-radius: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-bottom: 16px;
+  }
+  
+  .bottom-navigation {
+    position: sticky;
+    bottom: 0;
+    padding: 12px;
+    border-radius: 0;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+    margin-top: 20px;
+  }
+  
+  .nav-btn-top,
+  .nav-btn-bottom {
+    font-size: 13px;
+    padding: 10px 12px;
+    min-width: auto;
+    flex: 1;
+  }
+  
+  .cuisine-contacts-section {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  .contact-buttons {
+    flex-direction: column;
+  }
+  
+  .btn-contact {
+    width: 100%;
+    min-width: auto;
+  }
+  
+
+  
+  .hotel-section {
+    margin-bottom: 16px;
+  }
+  
+  .slide-counter-top {
+    font-size: var(--font-size-base);
+    padding: 6px 12px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-container {
+    padding: 0;
+  }
+  
+  #dashboard-slide {
+    padding: 12px;
+  }
+  
+  .hotel-table {
+    font-size: 13px;
+  }
+  
+  .hotel-table th,
+  .hotel-table td {
+    padding: 10px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  #title-slide {
+    padding: 20px;
+  }
+  
+  .title-content h1 {
+    font-size: 24px;
+  }
+  
+  .hotel-name {
+    font-size: 20px;
+  }
+  
+  .btn-primary {
+    padding: 14px 28px;
+    font-size: var(--font-size-base);
+  }
+  
+  .nav-btn-top,
+  .nav-btn-bottom {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  
+  .meta-value {
+    font-size: 18px;
+  }
+  
+  .room-price {
+    font-size: 18px;
+  }
+  
+  .contact-item {
+    font-size: 13px;
+  }
+}
+    </style>
+</head>
+<body>
+    <!-- Title Slide -->
+    <div id="title-slide" class="slide active">
+        <div class="title-content">
+            <h1>Выбор премиум-отелей Москвы для деловых поездок</h1>
+            <p>Подробный анализ 15 лучших гостиниц</p>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <button class="btn-primary" onclick="goToSlide(2)">НАЧАТЬ ПРОСМОТР</button>
+                <button class="btn-primary" style="background: var(--color-secondary); color: var(--color-text);" onclick="goToSlide(1)">📊 ДАШБОРД</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Slide -->
+    <div id="dashboard-slide" class="slide">
+        <div class="dashboard-container">
+            <div class="dashboard-header">
+                <h2>Общая статистика и аналитика</h2>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">Средняя цена</div>
+                    <div class="stat-value" id="avgPrice">20,167₽</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Средний рейтинг</div>
+                    <div class="stat-value">9.3/10</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Всего отелей</div>
+                    <div class="stat-value">15</div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-title">Распределение по цене</div>
+                    <div class="chart-container">
+                        <canvas id="priceChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-title">Топ-5 отелей по рейтингу</div>
+                    <div class="chart-container">
+                        <canvas id="ratingChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-title">Категории гостей</div>
+                    <div class="chart-container">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hotel-table-section">
+                <h3 class="section-title" style="text-align: center; margin-bottom: 24px;">Все отели (15)</h3>
+                <div style="overflow-x: auto;">
+                    <table id="hotelTable" class="hotel-table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Название отеля</th>
+                                <th>Средняя цена</th>
+                                <th>Рейтинг</th>
+                                <th>Рекомендуется для</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hotelTableBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 32px;">
+                <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                    <button class="btn-secondary" onclick="goToSlide(0)">🏠 ГЛАВНОЕ МЕНЮ</button>
+                    <button class="btn-primary" onclick="goToSlide(2)">ПЕРЕЙТИ К ПЕРВОМУ ОТЕЛЮ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hotel Slides (15 hotels) -->
+    <div id="hotel-slides-container"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const hotels = [
+            {
+                id: 1,
+                name: "Four Seasons Hotel Moscow",
+                cuisine: "Высокая международная кухня, авторская",
+                address: "Москва, ул. Охотный Ряд, 2",
+                phone: "+7 (499) 277-71-00",
+                email: "res.moscow@fourseasons.com",
+                website: "https://www.fourseasons.com/moscow",
+                booking_site: "https://www.fourseasons.com/moscow",
+                price: 68000,
+                rating: 9.8,
+                standard_rooms: [
+                    { name: "Номер Премьер", size: "43-54 м²", price: 155000, features: "Вид на Кремль, балкон/терраса, кровать king-size" },
+                    { name: "Люкс Делюкс", size: "97-136 м²", price: 180000, features: "Вид на Манежную площадь, 2 кровати, гостиная" }
+                ],
+                business_room: { name: "Люкс Посольский", size: "117-118 м²", price: 200000, features: "Вид на Кремль и Красную площадь, 2 комнаты, ванная комната премиум" },
+                presidential: { name: "Люкс Президентский", size: "212-213 м²", price: 1081000, features: "Панорамный вид на Красную площадь, Кремль, Манежную площадь, Василий Блаженный, спальня, гостиная, гардеробная, ванна с видом, мини-кухня" },
+                pros: ["Роскошь высочайшего уровня", "Вид на Кремль и Красную площадь", "Спа-центр 2500 м²", "Ресторан Amber Room", "Вид на Большой театр", "Конференц-центр 2140 м²", "Полный сервис премиум класса"],
+                cons: "Очень высокая цена",
+                parking: "✓ Охраняемая подземная парковка",
+                restaurants: "2 ресторана, Amber Room (высокая кухня), 4 бара-лоунжа, room service 24/7",
+                recommended_for: "VIP-гости, топ-менеджеры, государственные визиты, премиум мероприятия",
+                reviews_snippet: "Конференц-залы и организация мероприятий высочайшего уровня, лучший SPA-центр в Москве",
+                image: "https://pplx-res.cloudinary.com/image/upload/v1763022665/search_images/d92e2f1e64a5474f0cd3e0c64d1b92ed68c28be8.jpg"
+            },
+            {
+                id: 2,
+                name: "Metropol Hotel",
+                cuisine: "Классическая русская, высокая кухня",
+                address: "Москва, Театральный проезд, 2",
+                phone: "+7 (495) 501-78-00",
+                email: "res@metmos.ru",
+                website: "https://www.metropol-moscow.ru",
+                booking_site: "https://www.metropol-moscow.ru",
+                price: 38000,
+                rating: 9.7,
+                standard_rooms: [
+                    { name: "Номер Премьер", size: "52 м²", price: 75000, features: "Исторический дизайн, вид на Манежную площадь, кровать king-size" },
+                    { name: "Люкс Делюкс", size: "97-136 м²", price: 95000, features: "Вид на центр, спальня и гостиная" }
+                ],
+                business_room: { name: "Люкс Экзекьютив", size: "110 м²", price: 120000, features: "Вид на Кремль, спальня, рабочая зона" },
+                presidential: { name: "Люкс Президентский", size: "212 м²", price: 850000, features: "Панорамный вид на Красную площадь и центр, спальня, гостиная, библиотека, ванна с видом" },
+                pros: ["Исторический памятник", "Центр Москвы (Red Square Museum рядом)", "Завтраки с икрой (икра осетра 7500₽)", "Великолепное меню (стейк рибай 5500₽, паста 2200₽)", "Центральное расположение"],
+                cons: "Мало парковок, история может быть консервативна для некоторых",
+                parking: "✓ Ограниченная парковка",
+                restaurants: "Ресторан Савva (классическая музыка по вечерам, высокая кухня). Меню: икра, морепродукты, стейк рибай 5500₽, паста с грибами 2200₽",
+                recommended_for: "Исторический туризм, семейные поездки, деловые встречи с размахом",
+                reviews_snippet: "Завтраки - лучшие в Москве! Персонал потрясающий"
+            },
+
+            {
+                id: 3,
+                name: "Lotte Hotel Moscow",
+                cuisine: "Международная, японская (MEGUmi), авторская",
+                address: "Москва, Новинский бульвар, 8, стр. 2",
+                phone: "+7 (495) 287-05-00",
+                email: "Reservations@lottehotel.ru",
+                website: "https://www.lottehotelmoscow.ru",
+                booking_site: "https://www.lottehotelmoscow.ru",
+                price: 45000,
+                rating: 9.6,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "42 м²", price: 45000, features: "Современный дизайн, кровать king-size" },
+                    { name: "Номер Делюкс", size: "60 м²", price: 65000, features: "Вид на деловой центр, большая ванная, современное оборудование" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "74-80 м²", price: 80000, features: "Вид на Новинский бульвар, двухкомнатный, гостиная с мебелью, рабочая зона, кухня" },
+                presidential: { name: "Президентский Люкс", size: "171 м²", price: 200000, features: "9 этаж с видом на деловой центр, спальня, гардеробная, кухня, гостиная на 8 персон, система умный дом, Bang & Olufsen, джакузи, персональный дворецкий 24/7" },
+                pros: ["Самые просторные номера в столице", "Система умный дом", "Mandara Spa (джакузи, сауна, баня)", "Завтрак признан лучшим в Европе", "Панорамные виды", "Современный дизайн", "Персональное обслуживание"],
+                cons: "Цена высокая",
+                parking: "✓ Бесплатная охраняемая подземная парковка",
+                restaurants: "OVO Restaurant, MEGUmi, The Lounge Bar, The Terrace Bar. Завтрак шведский стол премиум, room service 24/7",
+                recommended_for: "Пары, люксовый отдых, романтические выходные, деловые встречи",
+                reviews_snippet: "Все продумано до деталей! Лучший завтрак. Спа-центр Mandara мирового уровня. Обслуживание выше всяких похвал"
+            },
+            {
+                id: 4,
+                name: "Radisson Collection Hotel, Moscow",
+                cuisine: "Международная, авторская",
+                address: "Москва, Кутузовский пр-т, 2/1, стр. 1",
+                phone: "+7 (495) 221-55-55",
+                email: "res@radissonmoscow.ru",
+                website: "https://www.radissonhotels.com/moscow",
+                booking_site: "https://www.radissonhotels.com/moscow",
+                price: 25000,
+                rating: 9.5,
+                standard_rooms: [
+                    { name: "Номер Collection", size: "28-32 м²", price: 15905, features: "Светлый дизайн, большие окна, ванная комната" },
+                    { name: "Улучшенный Collection", size: "35-40 м²", price: 17000, features: "Кофе-машина Nespresso, отличный завтрак (шведский стол)" }
+                ],
+                business_room: { name: "Люкс Collection Премиум", size: "50-60 м²", price: 35000, features: "Вид на город, спальня, рабочий стол, премиум мебель" },
+                presidential: { name: "Президентский люкс Collection", size: "80-90 м²", price: 60000, features: "Полная гостиная, спальня, ванная комната, панорамный вид, премиум обслуживание" },
+                pros: ["Безупречный сервис", "Панорамный вид на реку", "16 ресторанов и баров", "Спа-центр", "Бизнес-центр 2140 м²", "Услуга подготовки ко сну (редкость!)", "Вкусный завтрак", "Конференц-залы"],
+                cons: "",
+                parking: "✓ Охраняемая парковка",
+                restaurants: "16 ресторанов, 4 бара-лоунжа, бар у бассейна, room service 24/7, великолепный завтрак",
+                recommended_for: "Деловые поездки, пары, премиум-отдых",
+                reviews_snippet: "Услуга подготовки ко сну редкая даже для люкс-отелей! Завтрак чудесный по еде, подаче и сервису",
+                image: "https://pplx-res.cloudinary.com/image/upload/v1763022664/search_images/69808186ef3ca7e17d0e11b7135cc5daecb742a3.jpg"
+            },
+            {
+                id: 5,
+                name: "The Carlton, Moscow",
+                cuisine: "Авторская от шефа, суши, морепродукты",
+                address: "Москва, Тверская, 3",
+                phone: "+7 (495) 225-88-88",
+                email: "reservations@carltonmoscow.com",
+                website: "https://www.carltonmoscow.com",
+                booking_site: "https://www.carltonmoscow.com",
+                price: 19000,
+                rating: 9.8,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "40 м²", price: 19000, features: "Современный дизайн, просторная ванная" },
+                    { name: "Номер Делюкс", size: "50 м²", price: 28000, features: "Вид на город, гостиная зона" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "70 м²", price: 40000, features: "Рабочая зона, спальня, встречи до 6 персон" },
+                presidential: { name: "Люкс Президентский", size: "120 м²", price: 45000, features: "Панорамный вид, спальня, гостиная, премиум сервис" },
+                pros: ["Русское гостеприимство", "Качественный ресторан", "Высокий уровень обслуживания", "Авторская кухня"],
+                cons: "Цена выше среднего",
+                parking: "✓ Парковка доступна",
+                restaurants: "O2 Restaurant (авторская кухня от шефа Ивана Маркова, морепродукты, паста ручной работы), Novikov Restaurant & Bar (суши, японская кухня), Champagne Bar, Sartoria Lamberti",
+                recommended_for: "Деловые встречи, премиум-туризм, свадьбы",
+                reviews_snippet: "Русское гостеприимство, ресторан отличный, высокий уровень обслуживания"
+            },
+            {
+                id: 6,
+                name: "Swissôtel Красные Холмы",
+                cuisine: "Европейская, русская, авторская",
+                address: "Москва, Космодамианская наб., 52, стр. 6",
+                phone: "+7 (495) 787-98-00",
+                email: "swissotelmoscow.reservations@accor.ru",
+                website: "https://www.swissotelmoscow.ru",
+                booking_site: "https://www.swissotelmoscow.ru",
+                price: 25000,
+                rating: 9.4,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "30-35 м²", price: 12600, features: "Вид на город, современная ванная" },
+                    { name: "Номер Супериор", size: "40-50 м²", price: 18000, features: "Панорамный вид, большая ванная" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "65 м²", price: 28000, features: "Вид на центр, рабочая зона, спальня" },
+                presidential: { name: "Люкс Премьер", size: "100 м²", price: 45000, features: "Панорамный вид, гостиная, спальня, премиум обслуживание" },
+                pros: ["Виды на центр города", "Современные номера", "Спа-центр с бассейном и джакузи", "Удобная транспортная доступность", "Быстрый сервис"],
+                cons: "",
+                parking: "✓ Охраняемая крытая парковка 350₽/час, 2200₽/сутки",
+                restaurants: "Ресторан Акапелла (европейская, русская, авторская кухня), Лайтбар (лобби-бар), City Space Bar & Lounge (панорамный вид на 35 этаже)",
+                recommended_for: "Семьи, пары, деловые поездки",
+                reviews_snippet: "Потрясающий номер, просторный и красивый. Удобная кровать, большая ванная. Вежливый персонал"
+            },
+            {
+                id: 7,
+                name: "Ararat Park Hyatt Moscow",
+                cuisine: "Классическая, авторская",
+                address: "Москва, Неглинная, 4",
+                phone: "+7 (495) 783-15-50",
+                email: "reservations.moscow@hyatt.com",
+                website: "https://www.araratparkhotel.ru",
+                booking_site: "https://www.araratparkhotel.ru",
+                price: 39000,
+                rating: 9.6,
+                standard_rooms: [
+                    { name: "Park Twin", size: "45-50 м²", price: 47000, features: "Вид на город, 2 кровати" },
+                    { name: "Park Deluxe", size: "70-90 м²", price: 70000, features: "Вид на парк и центр, спальня и гостиная" }
+                ],
+                business_room: { name: "Люкс Дипломатический", size: "138 м²", price: 100000, features: "Зоны отдыха и работы, панорамный вид, премиум обслуживание" },
+                presidential: { name: "Люкс Президентский", size: "227 м²", price: 528000, features: "Вид на исторический центр, спальня, гостиная, премиум класс" },
+                pros: ["Центральное расположение (500м от Кремля)", "Персональный подход к гостям", "Классический стиль", "Элегантный дизайн", "Панорамные виды на Большой театр и Кремль"],
+                cons: "Высокая цена",
+                parking: "✓ Парковка доступна",
+                restaurants: "Несколько ресторанов, авторская кухня",
+                recommended_for: "Престиж, престижные мероприятия, одиночные VIP-гости",
+                reviews_snippet: "Премиум-класс, центральное расположение, индивидуальный подход к каждому гостю"
+            },
+            {
+                id: 8,
+                name: "Radisson Blu Olympiyskiy Hotel",
+                cuisine: "Международная, авторская",
+                address: "Москва, Олимпийский пр-т, 18/1",
+                phone: "+7 (495) 660-30-00",
+                email: "reservations@olympiyskiy.com",
+                website: "https://www.radissonhotels.com",
+                booking_site: "https://www.radissonhotels.com",
+                price: 10000,
+                rating: 9.3,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "28-32 м²", price: 10084, features: "Панорамный вид на Москву, кровать king-size" },
+                    { name: "Номер Делюкс", size: "40-45 м²", price: 14000, features: "Панорамный вид, большая ванная" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "60 м²", price: 22000, features: "Рабочая зона, спальня, вид на город" },
+                presidential: { name: "Люкс Премьер", size: "80 м²", price: 35000, features: "Панорамный вид, гостиная, спальня" },
+                pros: ["Новый отель", "Панорамный вид на всю Москву (379 номеров на 14-32 этажах)", "Уютная атмосфера", "Отличные завтраки", "Хорошее соотношение цена-качество", "Бесплатная парковка"],
+                cons: "",
+                parking: "✓ Бесплатная парковка (при наличии мест)",
+                restaurants: "Ресторан с панорамным видом, хорошие завтраки, room service",
+                recommended_for: "Семьи с детьми, деловые поездки с бюджетом",
+                reviews_snippet: "Новый отель, хорошее соотношение цена-качество. Вкусные завтраки"
+            },
+            {
+                id: 9,
+                name: "Москва Marriott Grand Hotel",
+                cuisine: "Средиземноморская, raw-блюда",
+                address: "Москва, Краснопрудная, 12",
+                phone: "+7 (495) 775-03-00",
+                email: "mpi.moscow@marriott.com",
+                website: "https://www.marriott.com",
+                booking_site: "https://www.marriott.com",
+                price: 15000,
+                rating: 9.1,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "32 м²", price: 15000, features: "Современный дизайн, вид на улицу" },
+                    { name: "Номер Супериор", size: "42 м²", price: 18000, features: "Вид на центр, просторная ванная" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "65 м²", price: 28000, features: "Рабочая зона, спальня, встречи" },
+                presidential: { name: "Люкс Премьер", size: "100 м²", price: 42000, features: "Панорамный вид, гостиная, спальня, премиум сервис" },
+                pros: ["Удачное расположение", "Высокий уровень сервиса", "Хорошие рестораны", "Бизнес-центр", "Центр города"],
+                cons: "Цена выше среднего",
+                parking: "✓ Парковка (4000₽/сутки)",
+                restaurants: "Cafe Imperial (авторская кухня, средиземноморская, raw-блюда), ресторан, room service 24/7",
+                recommended_for: "Туристы, семьи, деловые поездки",
+                reviews_snippet: "Хорошее расположение, качественный сервис, рестораны хорошие"
+            },
+            {
+                id: 10,
+                name: "Palmira Business Club",
+                cuisine: "Русская, бизнес-ланч",
+                address: "Москва, Театральный проезд, 5",
+                phone: "+7 (495) 928-88-88",
+                email: "info@palmirahotel.ru",
+                website: "https://www.palmirahotel.ru",
+                booking_site: "https://www.palmirahotel.ru",
+                price: 7000,
+                rating: 9.2,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "30 м²", price: 7000, features: "Просторная ванная, удобства" },
+                    { name: "Номер Делюкс", size: "40 м²", price: 9500, features: "Вид на город, большая ванная" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "50 м²", price: 14000, features: "Рабочая зона, спальня, встречи" },
+                presidential: { name: "Люкс Премьер", size: "70 м²", price: 22000, features: "Гостиная, спальня, вид на город" },
+                pros: ["Отличное соотношение цена-качество", "Бизнес-услуги", "Конференц-залы", "Центральное расположение", "Быстрое обслуживание"],
+                cons: "Не центральная локация (но рядом с центром)",
+                parking: "✓ Парковка (500₽/час)",
+                restaurants: "Ресторан, бизнес-ланч, кофейня",
+                recommended_for: "Длительные командировки, деловые встречи, бюджетное размещение",
+                reviews_snippet: "Лучшее соотношение цена-качество, отличные деловые услуги"
+            },
+            {
+                id: 11,
+                name: "AZIMUT Сити Отель Смоленская",
+                cuisine: "Интернациональная",
+                address: "Москва, Смоленская, 8",
+                phone: "+7 (495) 244-04-44",
+                email: "info@azimuthotels.com",
+                website: "https://azimuthotels.com",
+                booking_site: "https://azimuthotels.com",
+                price: 5500,
+                rating: 9.0,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "25-28 м²", price: 5500, features: "Чистый, центр, вид на улицу" },
+                    { name: "Номер Улучшенный", size: "35-40 м²", price: 7500, features: "Вид на центр, большая ванная" }
+                ],
+                business_room: { name: "Люкс", size: "50 м²", price: 12000, features: "Рабочая зона, спальня" },
+                presidential: { name: "Люкс Премьер", size: "70 м²", price: 22000, features: "Панорамный вид, гостиная, спальня" },
+                pros: ["Центральное расположение", "Хорошие отзывы", "Бюджетный вариант", "Чистые номера", "Удобное метро"],
+                cons: "Завтрак дорогой, скромные номера по размерам",
+                parking: "✓ Парковка (500₽/час)",
+                restaurants: "Ресторан, бизнес-ланч, кофейня",
+                recommended_for: "Бюджетный городской отдых, пары, туристы",
+                reviews_snippet: "Центр города, бюджетный вариант, чистые номера"
+            },
+            {
+                id: 12,
+                name: "Ibis Москва Центр Бахрушина",
+                cuisine: "Интернациональная",
+                address: "Москва, Бахрушина, 11",
+                phone: "+7 (495) 730-30-00",
+                email: "h5102@accor.com",
+                website: "https://www.accorhotels.com",
+                booking_site: "https://www.accorhotels.com",
+                price: 7500,
+                rating: 8.8,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "25 м²", price: 7500, features: "Простой дизайн, удобства" },
+                    { name: "Номер с видом", size: "30 м²", price: 9000, features: "Вид на город" }
+                ],
+                business_room: { name: "Люкс", size: "45 м²", price: 13000, features: "Рабочая зона, спальня" },
+                presidential: { name: "Люкс Премьер", size: "60 м²", price: 18000, features: "Гостиная, спальня, вид" },
+                pros: ["Низкая цена", "Хорошое расположение", "Простая комфортность", "Близко метро", "Международная сеть Accor"],
+                cons: "Простота интерьера, нет излишеств",
+                parking: "✓ Парковка (600₽/час)",
+                restaurants: "Ibis Kitchen, простой завтрак, room service",
+                recommended_for: "Молодежь, короткие туристические визиты, бюджетные путешественники",
+                reviews_snippet: "Экономичный вариант, хорошая локация, адекватное качество за цену"
+            },
+            {
+                id: 13,
+                name: "YE'S Botanica",
+                cuisine: "Кухня в апартаментах",
+                address: "Москва, Садовническая, 75",
+                phone: "+7 (495) 959-95-95",
+                email: "info@botanicaapartments.ru",
+                website: "https://www.botanicaapartments.ru",
+                booking_site: "https://www.botanicaapartments.ru",
+                price: 5500,
+                rating: 9.1,
+                standard_rooms: [
+                    { name: "Апартаменты 1-комн", size: "35 м²", price: 5500, features: "С кухней, гостиной, спальней" },
+                    { name: "Апартаменты 2-комн", size: "60 м²", price: 8000, features: "Полная кухня, 2 комнаты" }
+                ],
+                business_room: { name: "Люкс Апартаменты", size: "70 м²", price: 12000, features: "Полная кухня, спальня, гостиная" },
+                presidential: { name: "Премиум Апартаменты", size: "90 м²", price: 18000, features: "2 спальни, полная кухня, гостиная" },
+                pros: ["Апартаменты с кухней", "Близко метро", "Независимость", "Подходит для длительного проживания", "Экономия на еде"],
+                cons: "Мало развлечений в здании",
+                parking: "✓ Парковка (400₽/час)",
+                restaurants: "Кухня в апартаментах, кафе рядом, доставка еды",
+                recommended_for: "Семьи, самостоятельные путешественники, длительное проживание",
+                reviews_snippet: "Апартаменты с кухней, удобное расположение рядом с метро, идеально для длительного проживания"
+            },
+            {
+                id: 14,
+                name: "Отель На Высоте",
+                cuisine: "Кухня в номере",
+                address: "Москва, Вернадского пр-т, 18",
+                phone: "+7 (495) 939-80-80",
+                email: "info@navisote.ru",
+                website: "https://www.navisote.ru",
+                booking_site: "https://www.navisote.ru",
+                price: 6000,
+                rating: 9.2,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "30 м²", price: 6000, features: "Вид, новый ремонт" },
+                    { name: "Номер Люкс", size: "45 м²", price: 8500, features: "Есть кухня в номере, вид, ванна" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "55 м²", price: 12000, features: "Кухня, рабочая зона, спальня" },
+                presidential: { name: "Люкс Премьер", size: "75 м²", price: 18000, features: "Полная кухня, панорамный вид, гостиная" },
+                pros: ["Красивый вид", "Свежий ремонт", "Есть кухня в номере", "Экономия на еде", "Район МГУ (спокойно)"],
+                cons: "Не центр, район МГУ, дальше от достопримечательностей",
+                parking: "✓ Бесплатная парковка",
+                restaurants: "Кухня в номере, соседние кафе, доставка",
+                recommended_for: "Молодые пары, деловые поездки, спокойный отдых",
+                reviews_snippet: "Хороший вид, новый ремонт, удобные номера, спокойное место"
+            },
+            {
+                id: 15,
+                name: "Президент-Отель",
+                cuisine: "Русская, интернациональная",
+                address: "Москва, Большая Брестская, 20",
+                phone: "+7 (495) 933-33-33",
+                email: "reservations@presidenthotel.ru",
+                website: "https://www.presidenthotel.ru",
+                booking_site: "https://www.presidenthotel.ru",
+                price: 11000,
+                rating: 9.0,
+                standard_rooms: [
+                    { name: "Номер Стандарт", size: "30 м²", price: 11000, features: "Строгий интерьер, удобства" },
+                    { name: "Номер Делюкс", size: "40 м²", price: 14500, features: "Вид на город, большая ванная" }
+                ],
+                business_room: { name: "Люкс Бизнес", size: "55 м²", price: 18000, features: "Рабочая зона, спальня, встречи" },
+                presidential: { name: "Люкс Президентский", size: "80 м²", price: 30000, features: "Панорамный вид, гостиная, спальня, премиум сервис" },
+                pros: ["Высокий уровень сервиса", "Безопасность", "Центральное расположение", "Надежность", "Профессиональный персонал"],
+                cons: "Интерьер строгий, не очень современный",
+                parking: "✓ Парковка (600₽/час)",
+                restaurants: "Ресторан, бизнес-ланч, room service",
+                recommended_for: "Деловые поездки, государственные визиты, бизнесмены",
+                reviews_snippet: "Надежный отель для деловых целей, высокий уровень безопасности"
+            }
+        ];
+
+        let currentSlide = 0;
+
+        function createHotelSlides() {
+            const container = document.getElementById('hotel-slides-container');
+            hotels.forEach((hotel, index) => {
+                const slideDiv = document.createElement('div');
+                slideDiv.className = 'slide hotel-slide';
+                slideDiv.id = `hotel-${index}`;
+                
+                const stars = '⭐'.repeat(Math.floor(hotel.rating));
+                const prosHTML = hotel.pros.map(pro => `<li>${pro}</li>`).join('');
+                
+                // Room types HTML
+                const standardRoomsHTML = hotel.standard_rooms ? hotel.standard_rooms.map(room => `
+                    <div class="room-card room-standard">
+                        <div class="room-header">
+                            <div class="room-icon">🏨</div>
+                            <div>
+                                <div class="room-name">${room.name}</div>
+                                <div class="room-size">${room.size}</div>
+                            </div>
+                        </div>
+                        <div class="room-price">от ${room.price.toLocaleString('ru-RU')}₽</div>
+                        <div class="room-features">${room.features}</div>
+                    </div>
+                `).join('') : '';
+                
+                const businessRoomHTML = hotel.business_room ? `
+                    <div class="room-card room-business">
+                        <div class="business-badge">БИЗНЕС</div>
+                        <div class="room-header">
+                            <div class="room-icon">💼</div>
+                            <div>
+                                <div class="room-name">${hotel.business_room.name}</div>
+                                <div class="room-size">${hotel.business_room.size}</div>
+                            </div>
+                        </div>
+                        <div class="room-price">от ${hotel.business_room.price.toLocaleString('ru-RU')}₽</div>
+                        <div class="room-features">${hotel.business_room.features}</div>
+                    </div>
+                ` : '';
+                
+                const presidentialHTML = hotel.presidential ? `
+                    <div class="room-card room-presidential">
+                        <div class="presidential-badge">👑 ПРЕЗИДЕНТСКИЙ ЛЮКС</div>
+                        <div class="room-header">
+                            <div class="room-icon presidential-icon">⭐</div>
+                            <div>
+                                <div class="room-name">${hotel.presidential.name}</div>
+                                <div class="room-size">${hotel.presidential.size}</div>
+                            </div>
+                        </div>
+                        <div class="room-price presidential-price">от ${hotel.presidential.price.toLocaleString('ru-RU')}₽</div>
+                        <div class="room-features">${hotel.presidential.features}</div>
+                    </div>
+                ` : '';
+                
+                const imageHTML = hotel.image ? `
+                    <div class="hotel-section">
+                        <div class="hotel-image">
+                            <img src="${hotel.image}" alt="${hotel.name}" />
+                        </div>
+                    </div>
+                ` : '';
+                
+                slideDiv.innerHTML = `
+                    <div class="hotel-container">
+                        <!-- Top Navigation -->
+                        <div class="top-navigation">
+                            <button class="nav-btn nav-btn-top" onclick="previousSlide()" ${index === 0 ? 'disabled' : ''}>← НАЗАД</button>
+                            <button class="nav-btn nav-btn-top" onclick="goToSlide(0)">≡ ГЛАВНОЕ МЕНЮ</button>
+                            <button class="nav-btn nav-btn-top" onclick="goToSlide(1)">📊 ДАШБОРД</button>
+                            <button class="nav-btn nav-btn-top" onclick="nextSlide()" ${index === hotels.length - 1 ? 'disabled' : ''}>ВПЕРЕД →</button>
+                        </div>
+                        
+                        <div class="hotel-header">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                                <h2 class="hotel-name">${hotel.name}</h2>
+                                <span class="slide-counter-top">${index + 1}/${hotels.length}</span>
+                            </div>
+                            <div class="hotel-meta">
+                                <div class="meta-item">
+                                    <span class="meta-label">Рейтинг гостей</span>
+                                    <div>
+                                        <span class="meta-value">${hotel.rating}/10</span>
+                                        <div class="rating-stars">${stars}</div>
+                                    </div>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Адрес</span>
+                                    <div class="meta-value" style="font-size: 14px; color: var(--color-text);">${hotel.address}</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Cuisine and Contacts Section -->
+                        <div class="hotel-section cuisine-contacts-section">
+                            <div class="cuisine-block">
+                                <h3 class="section-title">👨‍🍳 Кухня</h3>
+                                <p class="cuisine-text">${hotel.cuisine}</p>
+                            </div>
+                            
+                            <div class="contacts-block">
+                                <h3 class="section-title">📞 Контакты отеля</h3>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <span class="contact-label">📍 Адрес:</span>
+                                        <span class="contact-value">${hotel.address}</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <span class="contact-label">☎️ Телефон:</span>
+                                        <a href="tel:${hotel.phone}" class="contact-value contact-link">${hotel.phone}</a>
+                                    </div>
+                                    <div class="contact-item">
+                                        <span class="contact-label">✉️ Email:</span>
+                                        <a href="mailto:${hotel.email}" class="contact-value contact-link">${hotel.email}</a>
+                                    </div>
+                                    <div class="contact-item">
+                                        <span class="contact-label">🌐 Сайт:</span>
+                                        <a href="${hotel.website}" target="_blank" class="contact-value contact-link">${hotel.website}</a>
+                                    </div>
+                                </div>
+                                <div class="contact-buttons">
+                                    <a href="tel:${hotel.phone}" class="btn-contact btn-call">📞 ПОЗВОНИТЬ</a>
+                                    <a href="${hotel.booking_site}" target="_blank" class="btn-contact btn-book">🌐 ЗАБРОНИРОВАТЬ НА САЙТЕ</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        ${imageHTML}
+                        
+                        <div class="hotel-section">
+                            <h3 class="section-title">Типы номеров и цены</h3>
+                            <div class="rooms-grid">
+                                ${presidentialHTML}
+                                ${businessRoomHTML}
+                                ${standardRoomsHTML}
+                            </div>
+                        </div>
+                        
+                        <div class="hotel-section">
+                            <h3 class="section-title">✓ Преимущества</h3>
+                            <ul class="pros-list">
+                                ${prosHTML}
+                            </ul>
+                        </div>
+                        
+                        ${hotel.cons ? `
+                        <div class="hotel-section">
+                            <h3 class="section-title">⚠ Особенности</h3>
+                            <p class="cons-text">${hotel.cons}</p>
+                        </div>
+                        ` : ''}
+                        
+                        ${hotel.parking ? `
+                        <div class="hotel-section">
+                            <h3 class="section-title">🚗 Парковка</h3>
+                            <p class="parking-info">${hotel.parking}</p>
+                        </div>
+                        ` : ''}
+                        
+                        ${hotel.restaurants ? `
+                        <div class="hotel-section">
+                            <h3 class="section-title">🍽 Рестораны</h3>
+                            <p class="restaurant-info">${hotel.restaurants}</p>
+                        </div>
+                        ` : ''}
+                        
+                        <div class="hotel-section">
+                            <h3 class="section-title">💬 Отзывы</h3>
+                            <div class="review-quote">
+                                "${hotel.reviews_snippet}"
+                            </div>
+                        </div>
+                        
+                        <div class="hotel-section">
+                            <h3 class="section-title">Рекомендуется для</h3>
+                            <span class="recommended-badge">${hotel.recommended_for}</span>
+                        </div>
+                        
+                        <div class="hotel-section">
+                            <h3 class="section-title">🌐 Официальный сайт отеля</h3>
+                            <a href="${hotel.website}" target="_blank" class="btn-website">ПОСМОТРЕТЬ ФОТО НА САЙТЕ</a>
+                        </div>
+                        
+                        <!-- Bottom Navigation -->
+                        <div class="bottom-navigation">
+                            <button class="nav-btn nav-btn-bottom" onclick="previousSlide()" ${index === 0 ? 'disabled' : ''}>← НАЗАД</button>
+                            <button class="nav-btn nav-btn-bottom" onclick="goToSlide(0)">≡ ГЛАВНОЕ МЕНЮ</button>
+                            <button class="nav-btn nav-btn-bottom" onclick="goToSlide(1)">📊 ДАШБОРД</button>
+                            <button class="nav-btn nav-btn-bottom" onclick="nextSlide()" ${index === hotels.length - 1 ? 'disabled' : ''}>ВПЕРЕД →</button>
+                        </div>
+                    </div>
+                `;
+                
+                container.appendChild(slideDiv);
+            });
+        }
+
+        function goToSlide(slideIndex) {
+            const slides = document.querySelectorAll('.slide');
+            slides[currentSlide].classList.remove('active');
+            currentSlide = slideIndex;
+            slides[currentSlide].classList.add('active');
+            
+            if (slideIndex === 0) {
+                setTimeout(() => {
+                    document.querySelector('.title-content').classList.add('animate');
+                }, 100);
+            }
+        }
+
+        function nextSlide() {
+            const slides = document.querySelectorAll('.slide');
+            if (currentSlide < slides.length - 1) {
+                goToSlide(currentSlide + 1);
+            }
+        }
+
+        function previousSlide() {
+            if (currentSlide > 0) {
+                goToSlide(currentSlide - 1);
+            }
+        }
+
+        function populateHotelTable() {
+            const tbody = document.getElementById('hotelTableBody');
+            hotels.forEach((hotel, index) => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${index + 1}</td>
+                    <td><strong>${hotel.name}</strong></td>
+                    <td>${hotel.price.toLocaleString('ru-RU')}₽</td>
+                    <td>${hotel.rating}/10 ⭐</td>
+                    <td>${hotel.recommended_for}</td>
+                    <td><button class="btn-table" onclick="goToSlide(${index + 2})">Открыть</button></td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+        
+        function initCharts() {
+            // Price Distribution Chart
+            const priceCtx = document.getElementById('priceChart').getContext('2d');
+            const cheap = hotels.filter(h => h.price < 10000).length;
+            const medium = hotels.filter(h => h.price >= 10000 && h.price < 20000).length;
+            const expensive = hotels.filter(h => h.price >= 20000).length;
+            
+            new Chart(priceCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Бюджетные (<10k₽)', 'Средние (10-20k₽)', 'Премиум (>20k₽)'],
+                    datasets: [{
+                        data: [cheap, medium, expensive],
+                        backgroundColor: ['#1FB8CD', '#FFC185', '#B4413C']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom'
+                        }
+                    }
+                }
+            });
+
+            // Top 5 Hotels by Rating
+            const ratingCtx = document.getElementById('ratingChart').getContext('2d');
+            const topHotels = [...hotels].sort((a, b) => b.rating - a.rating).slice(0, 5);
+            
+            new Chart(ratingCtx, {
+                type: 'bar',
+                data: {
+                    labels: topHotels.map(h => h.name.split(',')[0]),
+                    datasets: [{
+                        label: 'Рейтинг',
+                        data: topHotels.map(h => h.rating),
+                        backgroundColor: '#1FB8CD'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            min: 8,
+                            max: 10
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+
+            // Guest Category Distribution
+            const categoryCtx = document.getElementById('categoryChart').getContext('2d');
+            const categories = {
+                'Бизнес': 0,
+                'Семьи': 0,
+                'Пары': 0,
+                'VIP/Премиум': 0,
+                'Бюджетные': 0
+            };
+            
+            hotels.forEach(hotel => {
+                const rec = hotel.recommended_for.toLowerCase();
+                if (rec.includes('бизнес') || rec.includes('деловые') || rec.includes('командировки')) categories['Бизнес']++;
+                if (rec.includes('семьи') || rec.includes('семейные')) categories['Семьи']++;
+                if (rec.includes('пары') || rec.includes('романтика')) categories['Пары']++;
+                if (rec.includes('vip') || rec.includes('премиум') || rec.includes('престиж') || rec.includes('люксовый')) categories['VIP/Премиум']++;
+                if (rec.includes('бюджет') || rec.includes('молодежь')) categories['Бюджетные']++;
+            });
+            
+            new Chart(categoryCtx, {
+                type: 'bar',
+                data: {
+                    labels: Object.keys(categories),
+                    datasets: [{
+                        label: 'Количество отелей',
+                        data: Object.values(categories),
+                        backgroundColor: ['#1FB8CD', '#FFC185', '#B4413C', '#ECEBD5', '#5D878F']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            createHotelSlides();
+            populateHotelTable();
+            initCharts();
+            
+            // Calculate and update average price
+            const avgPrice = Math.round(hotels.reduce((sum, h) => sum + h.price, 0) / hotels.length);
+            document.getElementById('avgPrice').textContent = avgPrice.toLocaleString('ru-RU') + '₽';
+            
+            setTimeout(() => {
+                const titleContent = document.querySelector('.title-content');
+                if (titleContent) titleContent.classList.add('animate');
+            }, 100);
+            
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') nextSlide();
+                if (e.key === 'ArrowLeft') previousSlide();
+            });
+        });
+    </script>
+</body>
+</html>
